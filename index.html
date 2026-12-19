@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>姜奕平｜Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero：MAKE NOISE + 可拖曳旋轉黑膠 -->
+    <section class="hero-screen" id="home" aria-label="Portfolio 首頁">
+      <header class="site-nav">
+        <a class="brand" href="#home">Y.P. / PORTFOLIO</a>
+        <nav aria-label="主要導覽">
+          <a href="#about">ABOUT</a>
+          <a href="#works">WORKS</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+        <span class="nav-edition">2026 — SELECTED WORKS</span>
+      </header>
+
+      <div class="hero-copy">
+        <p class="hero-eyebrow">VISUAL DESIGNER / TAIWAN</p>
+        <h1><span>MAKE</span><span class="noise">NOISE.</span></h1>
+        <p class="hero-tagline">讓想法發聲，讓設計留下痕跡。</p>
+      </div>
+
+      <button class="hero-record-wrap record-button" type="button"
+        aria-label="向下拖曳或點擊黑膠唱片，進入關於我頁面"
+        aria-describedby="record-instruction">
+        <img class="hero-record" src="assets/vinyl.webp" alt="">
+        <span class="record-center-hint" id="record-instruction">DRAG DOWN<br>TO EXPLORE</span>
+      </button>
+      <div class="hero-bottom-note">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <!-- About：保留原本排版 -->
+    <section class="about section" id="about">
+      <div class="section-kicker"><span>01 — ABOUT ME</span><span>THE PERSON BEHIND THE WORK</span></div>
+      <div class="about-grid">
+        <div class="portrait-wrap">
+          <img src="assets/portrait.webp" alt="姜奕平個人形象照">
+          <span class="photo-label">YI-PING / 2026</span>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow red">HELLO, I'M</p>
+          <h2>姜奕平<span> YI-PING</span></h2>
+          <p class="about-lead">商業設計系學生，喜歡用視覺整理想法，<br>也喜歡讓作品帶一點自己的態度。</p>
+          <p class="about-text">關注品牌識別、包裝設計與視覺編排。從概念發想到視覺執行，嘗試在每個專案裡找到最適合的語言，讓設計不只是好看，也能好好說故事。</p>
+          <div class="about-meta">
+            <div><small>EDUCATION</small><b>商業設計系</b><span>MING CHUAN UNIVERSITY</span></div>
+            <div><small>FOCUS</small><b>Branding / Packaging</b><span>VISUAL COMMUNICATION</span></div>
+            <div><small>TOOLS</small><b>AI / PS / Figma</b><span>ADOBE CREATIVE CLOUD</span></div>
+          </div>
+          <div class="about-bottom"><span>DESIGN WITH A POINT OF VIEW.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品：PNG 圖片橫向滑動 -->
+    <section class="works section" id="works">
+      <div class="section-kicker"><span>02 — SELECTED WORKS</span><span>SWIPE TO EXPLORE →</span></div>
+      <div class="works-heading">
+        <h2>SELECTED<br><em>WORKS.</em></h2>
+        <p>從品牌、包裝到視覺企劃，<br>收錄近期的設計練習與作品。</p>
+      </div>
+      <div class="work-list" aria-label="左右滑動瀏覽作品">
+        <article class="work-card">
+          <div class="work-visual"><img src="assets/project-mcucd.png" alt="揀好設計作品視覺"><span class="work-no">01</span></div>
+          <div class="work-info"><div><small>VISUAL IDENTITY / EVENT</small><h3>揀・好設計師</h3></div><p>活動主視覺<br>視覺延伸與周邊設計</p></div>
+        </article>
+        <article class="work-card">
+          <div class="work-visual"><img src="assets/project-offfree.png" alt="音樂文化視覺作品"><span class="work-no">02</span></div>
+          <div class="work-info"><div><small>BRANDING / VISUAL</small><h3>音樂文化視覺</h3></div><p>品牌識別<br>視覺延伸物</p></div>
+        </article>
+        <article class="work-card">
+          <div class="work-visual"><img src="assets/project-tainan.png" alt="台南肆佰包裝設計"><span class="work-no">03</span></div>
+          <div class="work-info"><div><small>PACKAGING / CULTURE</small><h3>台南肆佰</h3></div><p>文化包裝設計<br>地方文化轉譯</p></div>
+        </article>
+      </div>
+      <div class="gallery-note">SCROLL / DRAG HORIZONTALLY TO VIEW MORE</div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-kicker"><span>03 — CONTACT</span><span>LET'S MAKE SOMETHING LOUD</span></div>
+      <h2>LET'S<br><span>CONNECT.</span></h2>
+      <p>有想法，就讓它開始發聲。</p>
+      <a class="mail-link" href="mailto:hello@example.com">SAY HELLO <span>↗</span></a>
+      <footer><span>姜奕平 / YI-PING CHIANG</span><span>© 2026 PORTFOLIO</span><a href="#home">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
